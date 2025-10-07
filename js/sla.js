@@ -2,76 +2,71 @@
 const products = [
     {
         id: 1,
-        name: "Teclado Kumara Pro Gamer RGB",
-        price: 259.99,
-        image: "image/kumara.png"
+        name: "caixa que o imbecil do Satoru Gojo ficou preso",
+        price: 145.99,
+        image: "image/caixa gojo.jpg"
     },
     {
         id: 2,
-        name: "Mouse Gamer Attack Shark x11",
-        price: 179.99,
-        image: "image/attackshark.png"
+        name: "Mangas (o preço é referente a uma unidade)",
+        price: 25.00,
+        image: "image/manga.jpg"
     },
     {
         id: 3,
-        name: "Fuxi-H3 HeadSet Gamer",
-        price: 199.99,
-        image: "image/fuxi-h3.png"
+        name: "pelúcia do sukuna polvo do humor muito fofo bb  ",
+        price: 67.98,
+        image: "image/sukuna bb.jpg"
     },
     {
         id: 4,
-        name: "Monitor Gamer Samsung T350 75hz",
-        price: 749.99,
-        image: "image/t350.png"
+        name: "Labubu de jujutsu kaisen (feito pra queimar, coisa feia)",
+        price: 150.87,
+        image: "image/labubu.jpg"
     },
     {
         id: 5,
-        name: "Computador Gamer Neologic White",
-        price: 2399.99,
-        image: "image/pc.png"
+        name: "Itadori que comeu todos os dedos do sukuna, bixo redondo gordo",
+        price: 59.99,
+        image: "image/itadori.jpg"
     },
     {
         id: 6,
-        name: "MousePad Force One Speed",
-        price: 59.99,
-        image: "image/forceone.png"
+        name: "Action figure do sukuna muito fofo lindo, cujo a morte foi roteiro",
+        price: 99.99,
+        image: "image/sukuna.jpg"
     },
     {
         id: 7,
-        name: "Processador AMD Ryzen 5 5600g",
-        price: 1200.99,
-        image: "image/5600.png"
+        name: "Funko pop do ''zoro'' (esse personagem é de jujutsu?? tava perdido aqui nas coisas.)",
+        price: 108.90,
+        image: "image/zoro.jpg"
     },
     {
         id: 8,
-        name: " Placa de Video NVIDIA RTX 4060",
-        price: 2714.99,
-        image: "image/rtx4060.png"
+        name: "pelúcia do melhor de jujutsu, do mais fofo bonito bb e bom coração",
+        price: 78.54,
+        image: "image/sukunaa.jpg"
     },
     {
         id: 9,
-        name: "KIT 3 fans ARGB Rise Mode",
+        name: "bolsa fofinha do maioral, apenas para levar as melhores coisas",
         price: 99.99,
-        image: "image/fansargb.png"
+        image: "image/bolsa.jpg"
     },
     {
         id: 10,
-        name: "Water Cooler Rise Mode RGB",
-        price: 250.99,
-        image: "image/watercooler.png"
+        name: "pelúcia desses boboes mortos (mentira o roteiro não deixou//o preço é pela unidade)",
+        price: 87.98,
+        image: "image/jj.jpg"
     },
     {
         id: 11,
-        name: "Controle Gamesir Nova Lite",
-        price: 179.99,
-        image: "image/novalite.png"
+        name: "Jujutsu catsen (KKKKKKKKKKKKKKKKK que piada maravilhosa, fui eu que criei)",
+        price: 100.00,
+        image: "image/jujutsu catsen.jpg"
     },
-    {
-        id: 12,
-        name: "Placa Mãe Gigabyte B550m",
-        price: 789.99,
-        image: "image/b550m.png"
-    },
+
 ];
 
 // Estado do carrinho
