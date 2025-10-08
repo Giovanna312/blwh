@@ -630,4 +630,34 @@ footer {
   .overlay.active {
     display: block;
   }
-  
+/* ======== BOTÃO CONFIRMAR VERMELHO (VERSÃO GRANDE) ======== */
+.btn-cadastro {
+  background-color: #585454; /* vermelho intenso */
+  color: #ffffff; /* texto branco */
+  border: none;
+  border-radius: 15px;
+  padding: 20px 60px; /* aumenta o tamanho */
+  font-size: 26px; /* texto maior */
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+
+}
+
+/* Efeito ao passar o mouse */
+.btn-cadastro:hover {
+  background-color: #ff1a1a; /* vermelho mais claro */
+  box-shadow: 0 8px 20px rgba(255, 0, 0, 0.6);
+  transform: scale(1.1);
+}
+
+/* Efeito ao clicar */
+.btn-cadastro:active {
+  background-color: #b30000; /* vermelho escuro */
+  transform: scale(0.97);
+}
+
+
+
