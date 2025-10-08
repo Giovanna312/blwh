@@ -256,7 +256,9 @@ overlay.addEventListener('click', () => {
       } else {
           campoCep.style.border = '4px solid green';
       }
-  }
+  };
+
+
 // Redirecionar ao clicar no botão Confirmar
 document.getElementById('confirmarbotao').addEventListener('click', function(event) {
 event.preventDefault(); // impede o envio do formulário
